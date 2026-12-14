@@ -1,0 +1,1259 @@
+{
+  "ARTISTS_OPTIONS": [
+    {
+      "default": true,
+      "name": "run extra artists",
+      "option": "classical_extra_artists",
+      "type": "Boolean"
+    },
+    {
+      "default": "orchestra, philharmonic, philharmonica, philharmoniker, musicians, academy, symphony, orkester",
+      "name": "orchestra strings",
+      "option": "cea_orchestras",
+      "type": "Text"
+    },
+    {
+      "default": "choir, choir vocals, chorus, singers, domchors, domspatzen, koor, kammerkoor",
+      "name": "choir strings",
+      "option": "cea_choirs",
+      "type": "Text"
+    },
+    {
+      "default": "ensemble, band, group, trio, quartet, quintet, sextet, septet, octet, chamber, consort, players, les ,the , quartett",
+      "name": "group strings",
+      "option": "cea_groups",
+      "type": "Text"
+    },
+    {
+      "default": true,
+      "name": "replace artist name with alias?",
+      "option": "cea_aliases",
+      "type": "Boolean",
+      "value": "replace"
+    },
+    {
+      "default": false,
+      "name": "replace artist name with alias?",
+      "option": "cea_aliases_composer",
+      "type": "Boolean",
+      "value": "composer"
+    },
+    {
+      "default": false,
+      "name": "replace artist name with alias?",
+      "option": "cea_no_aliases",
+      "type": "Boolean",
+      "value": "no replace"
+    },
+    {
+      "default": true,
+      "name": "alias vs credited-as",
+      "option": "cea_alias_overrides",
+      "type": "Boolean",
+      "value": "alias over-rides"
+    },
+    {
+      "default": false,
+      "name": "alias vs credited-as",
+      "option": "cea_credited_overrides",
+      "type": "Boolean",
+      "value": "credited-as over-rides"
+    },
+    {
+      "default": false,
+      "name": "use recording artist",
+      "option": "cea_ra_use",
+      "type": "Boolean"
+    },
+    {
+      "default": false,
+      "name": "recording artist name style",
+      "option": "cea_ra_trackartist",
+      "type": "Boolean",
+      "value": "track artist"
+    },
+    {
+      "default": true,
+      "name": "recording artist name style",
+      "option": "cea_ra_performer",
+      "type": "Boolean",
+      "value": "performer"
+    },
+    {
+      "default": false,
+      "name": "recording artist effect on track artist",
+      "option": "cea_ra_replace_ta",
+      "type": "Boolean",
+      "value": "replace"
+    },
+    {
+      "default": false,
+      "name": "disallow blank recording artist",
+      "option": "cea_ra_noblank_ta",
+      "type": "Boolean"
+    },
+    {
+      "default": true,
+      "name": "recording artist effect on track artist",
+      "option": "cea_ra_merge_ta",
+      "type": "Boolean",
+      "value": "merge"
+    },
+    {
+      "default": true,
+      "name": "Album prefix",
+      "option": "cea_composer_album",
+      "type": "Boolean"
+    },
+    {
+      "default": true,
+      "name": "include arrangers",
+      "option": "cea_arrangers",
+      "type": "Boolean"
+    },
+    {
+      "default": true,
+      "name": "exclude lyricists if no vocals",
+      "option": "cea_no_lyricists",
+      "type": "Boolean"
+    },
+    {
+      "default": true,
+      "name": "fix cyrillic",
+      "option": "cea_cyrillic",
+      "type": "Boolean"
+    },
+    {
+      "default": true,
+      "name": "use release credited-as name",
+      "option": "cea_credited",
+      "type": "Boolean"
+    },
+    {
+      "default": true,
+      "name": "use release relationship credited-as name",
+      "option": "cea_release_relationship_credited",
+      "type": "Boolean"
+    },
+    {
+      "default": true,
+      "name": "use release-group credited-as name",
+      "option": "cea_group_credited",
+      "type": "Boolean"
+    },
+    {
+      "default": false,
+      "name": "use recording credited-as name",
+      "option": "cea_recording_credited",
+      "type": "Boolean"
+    },
+    {
+      "default": true,
+      "name": "use recording relationship credited-as name",
+      "option": "cea_recording_relationship_credited",
+      "type": "Boolean"
+    },
+    {
+      "default": true,
+      "name": "use track credited-as name",
+      "option": "cea_track_credited",
+      "type": "Boolean"
+    },
+    {
+      "default": true,
+      "name": "use credited-as name for performer",
+      "option": "cea_performer_credited",
+      "type": "Boolean"
+    },
+    {
+      "default": false,
+      "name": "use credited-as name for composer",
+      "option": "cea_composer_credited",
+      "type": "Boolean"
+    },
+    {
+      "default": true,
+      "name": "use credited instrument",
+      "option": "cea_inst_credit",
+      "type": "Boolean"
+    },
+    {
+      "default": true,
+      "name": "exclude solo",
+      "option": "cea_no_solo",
+      "type": "Boolean"
+    },
+    {
+      "default": "choirmaster",
+      "name": "chorusmaster",
+      "option": "cea_chorusmaster",
+      "type": "Text"
+    },
+    {
+      "default": "orch.",
+      "name": "orchestrator",
+      "option": "cea_orchestrator",
+      "type": "Text"
+    },
+    {
+      "default": "leader",
+      "name": "concertmaster",
+      "option": "cea_concertmaster",
+      "type": "Text"
+    },
+    {
+      "default": "lyrics",
+      "name": "lyricist",
+      "option": "cea_lyricist",
+      "type": "Text"
+    },
+    {
+      "default": "libretto",
+      "name": "librettist",
+      "option": "cea_librettist",
+      "type": "Text"
+    },
+    {
+      "default": "writer",
+      "name": "writer",
+      "option": "cea_writer",
+      "type": "Text"
+    },
+    {
+      "default": "arr.",
+      "name": "arranger",
+      "option": "cea_arranger",
+      "type": "Text"
+    },
+    {
+      "default": "reconstructed",
+      "name": "reconstructed by",
+      "option": "cea_reconstructed",
+      "type": "Text"
+    },
+    {
+      "default": "revised",
+      "name": "revised by",
+      "option": "cea_revised",
+      "type": "Text"
+    },
+    {
+      "default": "trans.",
+      "name": "translator",
+      "option": "cea_translator",
+      "type": "Text"
+    },
+    {
+      "default": true,
+      "name": "split lyrics",
+      "option": "cea_split_lyrics",
+      "type": "Boolean"
+    },
+    {
+      "default": "lyrics",
+      "name": "lyrics",
+      "option": "cea_lyrics_tag",
+      "type": "Text"
+    },
+    {
+      "default": "albumnotes",
+      "name": "album lyrics",
+      "option": "cea_album_lyrics",
+      "type": "Text"
+    },
+    {
+      "default": "tracknotes",
+      "name": "track lyrics",
+      "option": "cea_track_lyrics",
+      "type": "Text"
+    }
+  ],
+  "GENRE_OPTIONS": [
+    {
+      "default": "genre",
+      "name": "main genre tag",
+      "option": "cwp_genre_tag",
+      "type": "Text"
+    },
+    {
+      "default": "sub-genre",
+      "name": "sub-genre tag",
+      "option": "cwp_subgenre_tag",
+      "type": "Text"
+    },
+    {
+      "default": true,
+      "name": "source genre from file",
+      "option": "cwp_genres_use_file",
+      "type": "Boolean"
+    },
+    {
+      "default": true,
+      "name": "source genre from folksonomy tags",
+      "option": "cwp_genres_use_folks",
+      "type": "Boolean"
+    },
+    {
+      "default": true,
+      "name": "source genre from work-type(s)",
+      "option": "cwp_genres_use_worktype",
+      "type": "Boolean"
+    },
+    {
+      "default": false,
+      "name": "infer genre from artist details(s)",
+      "option": "cwp_genres_infer",
+      "type": "Boolean"
+    },
+    {
+      "default": true,
+      "name": "apply filter to genres",
+      "option": "cwp_genres_filter",
+      "type": "Boolean"
+    },
+    {
+      "default": "Classical, Chamber music, Concerto, Symphony, Opera, Orchestral, Sonata, Choral, Aria, Ballet, Oratorio, Motet, Symphonic poem, Suite, Partita, Song-cycle, Overture, Mass, Cantata",
+      "name": "classical main genres",
+      "option": "cwp_genres_classical_main",
+      "type": "PlainText"
+    },
+    {
+      "default": "Chant, Classical crossover, Minimalism, Avant-garde, Impressionist, Aria, Duet, Trio, Quartet",
+      "name": "classical sub-genres",
+      "option": "cwp_genres_classical_sub",
+      "type": "PlainText"
+    },
+    {
+      "default": "Alternative music, Blues, Country, Dance, Easy listening, Electronic music, Folk, Folk / pop, Hip hop / rap, Indie,  Religious, Asian, Jazz, Latin, New age, Pop, R&B / Soul, Reggae, Rock, World music, Celtic folk, French Medieval",
+      "name": "general main genres",
+      "option": "cwp_genres_other_main",
+      "type": "PlainText"
+    },
+    {
+      "default": "Song, Vocal, Christmas, Instrumental",
+      "name": "general sub-genres",
+      "option": "cwp_genres_other_sub",
+      "type": "PlainText"
+    },
+    {
+      "default": true,
+      "name": "treat arranger as for composer for genre-setting",
+      "option": "cwp_genres_arranger_as_composer",
+      "type": "Boolean"
+    },
+    {
+      "default": false,
+      "name": "make tracks classical",
+      "option": "cwp_genres_classical_all",
+      "type": "Boolean",
+      "value": "all"
+    },
+    {
+      "default": true,
+      "name": "make tracks classical",
+      "option": "cwp_genres_classical_selective",
+      "type": "Boolean",
+      "value": "selective"
+    },
+    {
+      "default": false,
+      "name": "exclude \"classical\" from main genre tag",
+      "option": "cwp_genres_classical_exclude",
+      "type": "Boolean"
+    },
+    {
+      "default": "1",
+      "name": "classical flag",
+      "option": "cwp_genres_flag_text",
+      "type": "Text"
+    },
+    {
+      "default": "is_classical",
+      "name": "classical flag tag",
+      "option": "cwp_genres_flag_tag",
+      "type": "Text"
+    },
+    {
+      "default": "Other",
+      "name": "default genre",
+      "option": "cwp_genres_default",
+      "type": "Text"
+    },
+    {
+      "default": "instrument",
+      "name": "instruments tag",
+      "option": "cwp_instruments_tag",
+      "type": "Text"
+    },
+    {
+      "default": true,
+      "name": "use MB instrument names",
+      "option": "cwp_instruments_MB_names",
+      "type": "Boolean"
+    },
+    {
+      "default": true,
+      "name": "use credited instrument names",
+      "option": "cwp_instruments_credited_names",
+      "type": "Boolean"
+    },
+    {
+      "default": "key",
+      "name": "key tag",
+      "option": "cwp_key_tag",
+      "type": "Text"
+    },
+    {
+      "default": true,
+      "name": "contingent include key in workname",
+      "option": "cwp_key_contingent_include",
+      "type": "Boolean",
+      "value": "contingent"
+    },
+    {
+      "default": false,
+      "name": "never include key in workname",
+      "option": "cwp_key_never_include",
+      "type": "Boolean",
+      "value": "never"
+    },
+    {
+      "default": false,
+      "name": "include key in workname",
+      "option": "cwp_key_include",
+      "type": "Boolean",
+      "value": "always"
+    },
+    {
+      "default": "work_year",
+      "name": "workdate tag",
+      "option": "cwp_workdate_tag",
+      "type": "Text"
+    },
+    {
+      "default": true,
+      "name": "use composed for workdate",
+      "option": "cwp_workdate_source_composed",
+      "type": "Boolean"
+    },
+    {
+      "default": true,
+      "name": "use published for workdate",
+      "option": "cwp_workdate_source_published",
+      "type": "Boolean"
+    },
+    {
+      "default": true,
+      "name": "use premiered for workdate",
+      "option": "cwp_workdate_source_premiered",
+      "type": "Boolean"
+    },
+    {
+      "default": false,
+      "name": "use workdate sources sequentially",
+      "option": "cwp_workdate_use_first",
+      "type": "Boolean",
+      "value": "sequence"
+    },
+    {
+      "default": true,
+      "name": "use all workdate sources",
+      "option": "cwp_workdate_use_all",
+      "type": "Boolean",
+      "value": "all"
+    },
+    {
+      "default": true,
+      "name": "annotate dates",
+      "option": "cwp_workdate_annotate",
+      "type": "Boolean"
+    },
+    {
+      "default": true,
+      "name": "include workdate in workname",
+      "option": "cwp_workdate_include",
+      "type": "Boolean"
+    },
+    {
+      "default": "period",
+      "name": "period tag",
+      "option": "cwp_period_tag",
+      "type": "Text"
+    },
+    {
+      "default": false,
+      "name": "treat arranger as for composer for period-setting",
+      "option": "cwp_periods_arranger_as_composer",
+      "type": "Boolean"
+    },
+    {
+      "default": "Early, -3000,800; Medieval, 800,1400; Renaissance, 1400, 1600; Baroque, 1600,1750; Classical, 1750,1820; Early Romantic, 1800,1850; Late Romantic, 1850,1910; 20th Century, 1910,1975; Contemporary, 1975,2525",
+      "name": "period map",
+      "option": "cwp_period_map",
+      "type": "PlainText"
+    }
+  ],
+  "OTHER_OPTIONS": [
+    {
+      "default": true,
+      "option": "use_cache",
+      "type": "Boolean"
+    },
+    {
+      "default": true,
+      "name": "replace with alias?",
+      "option": "cwp_aliases",
+      "type": "Boolean",
+      "value": "replace"
+    },
+    {
+      "default": false,
+      "name": "replace with alias?",
+      "option": "cwp_no_aliases",
+      "type": "Boolean",
+      "value": "no replace"
+    },
+    {
+      "default": false,
+      "name": "alias replacement type",
+      "option": "cwp_aliases_all",
+      "type": "Boolean",
+      "value": "all"
+    },
+    {
+      "default": true,
+      "name": "alias replacement type",
+      "option": "cwp_aliases_greek",
+      "type": "Boolean",
+      "value": "non-latin"
+    },
+    {
+      "default": false,
+      "name": "alias replacement type",
+      "option": "cwp_aliases_tagged",
+      "type": "Boolean",
+      "value": "tagged works"
+    },
+    {
+      "default": "use_alias",
+      "name": "use_alias tag text",
+      "option": "cwp_aliases_tag_text",
+      "type": "Text"
+    },
+    {
+      "default": true,
+      "name": "use_alias tags all",
+      "option": "cwp_aliases_tags_all",
+      "type": "Boolean"
+    },
+    {
+      "default": false,
+      "name": "use_alias tags user",
+      "option": "cwp_aliases_tags_user",
+      "type": "Boolean"
+    },
+    {
+      "default": false,
+      "option": "cwp_use_sk",
+      "type": "Boolean"
+    },
+    {
+      "default": false,
+      "option": "cwp_write_sk",
+      "type": "Boolean"
+    },
+    {
+      "default": 6,
+      "option": "cwp_retries",
+      "type": "Integer"
+    },
+    {
+      "default": false,
+      "name": "use Muso ref database",
+      "option": "cwp_use_muso_refdb",
+      "type": "Boolean"
+    },
+    {
+      "default": false,
+      "name": "use Muso classical genres",
+      "option": "cwp_muso_genres",
+      "type": "Boolean"
+    },
+    {
+      "default": false,
+      "name": "use Muso classical composers",
+      "option": "cwp_muso_classical",
+      "type": "Boolean"
+    },
+    {
+      "default": false,
+      "name": "use Muso composer dates",
+      "option": "cwp_muso_dates",
+      "type": "Boolean"
+    },
+    {
+      "default": false,
+      "name": "use Muso periods",
+      "option": "cwp_muso_periods",
+      "type": "Boolean"
+    },
+    {
+      "default": "C:\\Users\\Public\\Music\\muso\\database",
+      "name": "path to Muso database",
+      "option": "cwp_muso_path",
+      "type": "Text"
+    },
+    {
+      "default": "Reference.xml",
+      "name": "name of Muso reference database",
+      "option": "cwp_muso_refdb",
+      "type": "Text"
+    },
+    {
+      "default": true,
+      "option": "log_error",
+      "type": "Boolean"
+    },
+    {
+      "default": true,
+      "option": "log_warning",
+      "type": "Boolean"
+    },
+    {
+      "default": false,
+      "option": "log_debug",
+      "type": "Boolean"
+    },
+    {
+      "default": true,
+      "option": "log_basic",
+      "type": "Boolean"
+    },
+    {
+      "default": false,
+      "option": "log_info",
+      "type": "Boolean"
+    },
+    {
+      "default": "stamp",
+      "option": "ce_version_tag",
+      "type": "Text"
+    },
+    {
+      "default": "comment",
+      "option": "cea_options_tag",
+      "type": "Text"
+    },
+    {
+      "default": "comment",
+      "option": "cwp_options_tag",
+      "type": "Text"
+    },
+    {
+      "default": false,
+      "option": "cea_override",
+      "type": "Boolean"
+    },
+    {
+      "default": false,
+      "option": "ce_tagmap_override",
+      "type": "Boolean"
+    },
+    {
+      "default": false,
+      "option": "cwp_override",
+      "type": "Boolean"
+    },
+    {
+      "default": false,
+      "option": "ce_genres_override",
+      "type": "Boolean"
+    },
+    {
+      "default": false,
+      "option": "ce_options_overwrite",
+      "type": "Boolean"
+    },
+    {
+      "default": false,
+      "option": "ce_no_run",
+      "type": "Boolean"
+    },
+    {
+      "default": false,
+      "option": "ce_show_ui_tags",
+      "type": "Boolean"
+    },
+    {
+      "default": "Work diff: (groupheading_DIFF, work_DIFF, top_work_DIFF, grouping_DIFF) / Part diff: (part_DIFF, movement_DIFF) / Missing file metadata: 002_important_warning",
+      "name": "tags for ui columns",
+      "option": "ce_ui_tags",
+      "type": "PlainText"
+    }
+  ],
+  "PICARD_OPTIONS": [
+    {
+      "default": false,
+      "name": "standardize artists",
+      "option": "standardize_artists",
+      "type": "Boolean"
+    },
+    {
+      "default": true,
+      "name": "translate artist names",
+      "option": "translate_artist_names",
+      "type": "Boolean"
+    }
+  ],
+  "TAG_DETAIL_OPTIONS": [
+    {
+      "default": "album_soloists, album_ensembles, album_conductors",
+      "name": "line 1_source",
+      "option": "cea_source_1",
+      "type": "Combo"
+    },
+    {
+      "default": "artist, artists",
+      "name": "line 1_tag",
+      "option": "cea_tag_1",
+      "type": "Text"
+    },
+    {
+      "default": false,
+      "name": "line 1_conditional",
+      "option": "cea_cond_1",
+      "type": "Boolean"
+    },
+    {
+      "default": "recording_artists",
+      "name": "line 2_source",
+      "option": "cea_source_2",
+      "type": "Combo"
+    },
+    {
+      "default": "artist, artists",
+      "name": "line 2_tag",
+      "option": "cea_tag_2",
+      "type": "Text"
+    },
+    {
+      "default": true,
+      "name": "line 2_conditional",
+      "option": "cea_cond_2",
+      "type": "Boolean"
+    },
+    {
+      "default": "soloist_names, ensemble_names, conductors",
+      "name": "line 3_source",
+      "option": "cea_source_3",
+      "type": "Combo"
+    },
+    {
+      "default": "artist, artists",
+      "name": "line 3_tag",
+      "option": "cea_tag_3",
+      "type": "Text"
+    },
+    {
+      "default": true,
+      "name": "line 3_conditional",
+      "option": "cea_cond_3",
+      "type": "Boolean"
+    },
+    {
+      "default": "soloists",
+      "name": "line 4_source",
+      "option": "cea_source_4",
+      "type": "Combo"
+    },
+    {
+      "default": "soloists, trackartist, involved people",
+      "name": "line 4_tag",
+      "option": "cea_tag_4",
+      "type": "Text"
+    },
+    {
+      "default": false,
+      "name": "line 4_conditional",
+      "option": "cea_cond_4",
+      "type": "Boolean"
+    },
+    {
+      "default": "release",
+      "name": "line 5_source",
+      "option": "cea_source_5",
+      "type": "Combo"
+    },
+    {
+      "default": "release_name",
+      "name": "line 5_tag",
+      "option": "cea_tag_5",
+      "type": "Text"
+    },
+    {
+      "default": false,
+      "name": "line 5_conditional",
+      "option": "cea_cond_5",
+      "type": "Boolean"
+    },
+    {
+      "default": "ensemble_names",
+      "name": "line 6_source",
+      "option": "cea_source_6",
+      "type": "Combo"
+    },
+    {
+      "default": "band",
+      "name": "line 6_tag",
+      "option": "cea_tag_6",
+      "type": "Text"
+    },
+    {
+      "default": false,
+      "name": "line 6_conditional",
+      "option": "cea_cond_6",
+      "type": "Boolean"
+    },
+    {
+      "default": "composers",
+      "name": "line 7_source",
+      "option": "cea_source_7",
+      "type": "Combo"
+    },
+    {
+      "default": "artist",
+      "name": "line 7_tag",
+      "option": "cea_tag_7",
+      "type": "Text"
+    },
+    {
+      "default": true,
+      "name": "line 7_conditional",
+      "option": "cea_cond_7",
+      "type": "Boolean"
+    },
+    {
+      "default": "MB_artists",
+      "name": "line 8_source",
+      "option": "cea_source_8",
+      "type": "Combo"
+    },
+    {
+      "default": "composer",
+      "name": "line 8_tag",
+      "option": "cea_tag_8",
+      "type": "Text"
+    },
+    {
+      "default": true,
+      "name": "line 8_conditional",
+      "option": "cea_cond_8",
+      "type": "Boolean"
+    },
+    {
+      "default": "arranger",
+      "name": "line 9_source",
+      "option": "cea_source_9",
+      "type": "Combo"
+    },
+    {
+      "default": "composer",
+      "name": "line 9_tag",
+      "option": "cea_tag_9",
+      "type": "Text"
+    },
+    {
+      "default": true,
+      "name": "line 9_conditional",
+      "option": "cea_cond_9",
+      "type": "Boolean"
+    },
+    {
+      "default": "",
+      "name": "line 10_source",
+      "option": "cea_source_10",
+      "type": "Combo"
+    },
+    {
+      "default": "",
+      "name": "line 10_tag",
+      "option": "cea_tag_10",
+      "type": "Text"
+    },
+    {
+      "default": false,
+      "name": "line 10_conditional",
+      "option": "cea_cond_10",
+      "type": "Boolean"
+    },
+    {
+      "default": "",
+      "name": "line 11_source",
+      "option": "cea_source_11",
+      "type": "Combo"
+    },
+    {
+      "default": "",
+      "name": "line 11_tag",
+      "option": "cea_tag_11",
+      "type": "Text"
+    },
+    {
+      "default": false,
+      "name": "line 11_conditional",
+      "option": "cea_cond_11",
+      "type": "Boolean"
+    },
+    {
+      "default": "",
+      "name": "line 12_source",
+      "option": "cea_source_12",
+      "type": "Combo"
+    },
+    {
+      "default": "",
+      "name": "line 12_tag",
+      "option": "cea_tag_12",
+      "type": "Text"
+    },
+    {
+      "default": false,
+      "name": "line 12_conditional",
+      "option": "cea_cond_12",
+      "type": "Boolean"
+    },
+    {
+      "default": "",
+      "name": "line 13_source",
+      "option": "cea_source_13",
+      "type": "Combo"
+    },
+    {
+      "default": "",
+      "name": "line 13_tag",
+      "option": "cea_tag_13",
+      "type": "Text"
+    },
+    {
+      "default": false,
+      "name": "line 13_conditional",
+      "option": "cea_cond_13",
+      "type": "Boolean"
+    },
+    {
+      "default": "",
+      "name": "line 14_source",
+      "option": "cea_source_14",
+      "type": "Combo"
+    },
+    {
+      "default": "",
+      "name": "line 14_tag",
+      "option": "cea_tag_14",
+      "type": "Text"
+    },
+    {
+      "default": false,
+      "name": "line 14_conditional",
+      "option": "cea_cond_14",
+      "type": "Boolean"
+    },
+    {
+      "default": "",
+      "name": "line 15_source",
+      "option": "cea_source_15",
+      "type": "Combo"
+    },
+    {
+      "default": "",
+      "name": "line 15_tag",
+      "option": "cea_tag_15",
+      "type": "Text"
+    },
+    {
+      "default": false,
+      "name": "line 15_conditional",
+      "option": "cea_cond_15",
+      "type": "Boolean"
+    },
+    {
+      "default": "",
+      "name": "line 16_source",
+      "option": "cea_source_16",
+      "type": "Combo"
+    },
+    {
+      "default": "",
+      "name": "line 16_tag",
+      "option": "cea_tag_16",
+      "type": "Text"
+    },
+    {
+      "default": false,
+      "name": "line 16_conditional",
+      "option": "cea_cond_16",
+      "type": "Boolean"
+    }
+  ],
+  "TAG_OPTIONS": [
+    {
+      "default": "artist, artistsort",
+      "name": "Tags to blank",
+      "option": "cea_blank_tag",
+      "type": "Text"
+    },
+    {
+      "default": "performer:orchestra, performer:choir, performer:choir vocals",
+      "name": "Tags to blank 2",
+      "option": "cea_blank_tag_2",
+      "type": "Text"
+    },
+    {
+      "default": "",
+      "name": "File tags to keep",
+      "option": "cea_keep",
+      "type": "Text"
+    },
+    {
+      "default": false,
+      "name": "Clear previous tags",
+      "option": "cea_clear_tags",
+      "type": "Boolean"
+    },
+    {
+      "default": true,
+      "name": "populate sort tags",
+      "option": "cea_tag_sort",
+      "type": "Boolean"
+    }
+  ],
+  "WORKPARTS_OPTIONS": [
+    {
+      "default": true,
+      "name": "run work parts",
+      "option": "classical_work_parts",
+      "type": "Boolean"
+    },
+    {
+      "default": true,
+      "name": "include collection relations",
+      "option": "cwp_collections",
+      "type": "Boolean"
+    },
+    {
+      "default": true,
+      "name": "allow-empty-parts",
+      "option": "cwp_allow_empty_parts",
+      "type": "Boolean"
+    },
+    {
+      "default": 2,
+      "name": "min common words to eliminate",
+      "option": "cwp_common_chars",
+      "type": "Integer"
+    },
+    {
+      "default": 2,
+      "name": "in-string proximity trigger",
+      "option": "cwp_proximity",
+      "type": "Integer"
+    },
+    {
+      "default": 1,
+      "name": "end-string proximity trigger",
+      "option": "cwp_end_proximity",
+      "type": "Integer"
+    },
+    {
+      "default": true,
+      "name": "hyphen-splitting",
+      "option": "cwp_split_hyphenated",
+      "type": "Boolean"
+    },
+    {
+      "default": 100,
+      "name": "similarity threshold",
+      "option": "cwp_substring_match",
+      "type": "Integer"
+    },
+    {
+      "default": true,
+      "name": "disallow empty part names",
+      "option": "cwp_fill_part",
+      "type": "Boolean"
+    },
+    {
+      "default": "a, the, in, on, at, of, after, and, de, d'un, d'une, la, le, no, from, &, e, ed, et, un, une, al, ala, alla",
+      "name": "prepositions",
+      "option": "cwp_prepositions",
+      "type": "Text"
+    },
+    {
+      "default": " part , act , scene, movement, movt, no. , no , n., n , nr., nr , book , the , a , la , le , un , une , el , il , tableau, from , KV ,Concerto in, Concerto",
+      "name": "ignore prefixes",
+      "option": "cwp_removewords",
+      "type": "Text"
+    },
+    {
+      "default": "(1, one) / (2, two) / (3, three) / (&, and) / (Rezitativ, Recitativo, Recitative) / (Sinfonia, Sinfonie, Symphonie, Symphony) / (Arie, Aria) / (Minuetto, Menuetto, Minuetta, Menuet, Minuet) / (Bourée, Bouree , Bourrée)",
+      "name": "synonyms",
+      "option": "cwp_synonyms",
+      "type": "PlainText"
+    },
+    {
+      "default": "(words to be replaced, replacement words) / (please blank me, ) / (etc, etc)",
+      "name": "replacements",
+      "option": "cwp_replacements",
+      "type": "Text"
+    },
+    {
+      "default": false,
+      "name": "Style",
+      "option": "cwp_titles",
+      "type": "Boolean",
+      "value": "Titles"
+    },
+    {
+      "default": false,
+      "name": "Style",
+      "option": "cwp_works",
+      "type": "Boolean",
+      "value": "Works"
+    },
+    {
+      "default": true,
+      "name": "Style",
+      "option": "cwp_extended",
+      "type": "Boolean",
+      "value": "Extended"
+    },
+    {
+      "default": true,
+      "name": "Work source",
+      "option": "cwp_hierarchical_works",
+      "type": "Boolean",
+      "value": "Hierarchy"
+    },
+    {
+      "default": false,
+      "name": "Work source",
+      "option": "cwp_level0_works",
+      "type": "Boolean",
+      "value": "Level_0"
+    },
+    {
+      "default": true,
+      "name": "Derive works from title",
+      "option": "cwp_derive_works_from_title",
+      "type": "Boolean"
+    },
+    {
+      "default": "part, movement, subtitle",
+      "name": "movement tag inc num",
+      "option": "cwp_movt_tag_inc",
+      "type": "Text"
+    },
+    {
+      "default": "",
+      "name": "movement tag exc num",
+      "option": "cwp_movt_tag_exc",
+      "type": "Text"
+    },
+    {
+      "default": "movement",
+      "name": "1-level movement tag inc num",
+      "option": "cwp_movt_tag_inc1",
+      "type": "Text"
+    },
+    {
+      "default": "",
+      "name": "1-level movement tag exc num",
+      "option": "cwp_movt_tag_exc1",
+      "type": "Text"
+    },
+    {
+      "default": "movementnumber",
+      "name": "movement num tag",
+      "option": "cwp_movt_no_tag",
+      "type": "Text"
+    },
+    {
+      "default": "movementtotal",
+      "name": "movement tot tag",
+      "option": "cwp_movt_tot_tag",
+      "type": "Text"
+    },
+    {
+      "default": "groupheading, work",
+      "name": "multi-level work tag",
+      "option": "cwp_work_tag_multi",
+      "type": "Text"
+    },
+    {
+      "default": "",
+      "name": "single level work tag",
+      "option": "cwp_work_tag_single",
+      "type": "Text"
+    },
+    {
+      "default": "top_work, style, grouping",
+      "name": "top level work tag",
+      "option": "cwp_top_tag",
+      "type": "Text"
+    },
+    {
+      "default": ":",
+      "name": "multi-level work separator",
+      "option": "cwp_multi_work_sep",
+      "type": "Combo"
+    },
+    {
+      "default": ":",
+      "name": "single level work separator",
+      "option": "cwp_single_work_sep",
+      "type": "Combo"
+    },
+    {
+      "default": ".",
+      "name": "movement number separator",
+      "option": "cwp_movt_no_sep",
+      "type": "Combo"
+    },
+    {
+      "default": true,
+      "name": "show partial recordings",
+      "option": "cwp_partial",
+      "type": "Boolean"
+    },
+    {
+      "default": "(part)",
+      "name": "partial text",
+      "option": "cwp_partial_text",
+      "type": "Text"
+    },
+    {
+      "default": true,
+      "name": "include arrangement of",
+      "option": "cwp_arrangements",
+      "type": "Boolean"
+    },
+    {
+      "default": "Arrangement:",
+      "name": "arrangements text",
+      "option": "cwp_arrangements_text",
+      "type": "Text"
+    },
+    {
+      "default": true,
+      "name": "list medleys",
+      "option": "cwp_medley",
+      "type": "Boolean"
+    },
+    {
+      "default": "Medley",
+      "name": "medley text",
+      "option": "cwp_medley_text",
+      "type": "Text"
+    }
+  ]
+}
